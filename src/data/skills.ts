@@ -1,0 +1,218 @@
+import { type SkillDefinition } from "@/types";
+
+export const SKILLS_CATALOG: readonly SkillDefinition[] = [
+  // ── IT & Software Skills ──
+  {
+    id: "python",
+    name: "Python",
+    branch: "IT",
+    category: "programming",
+    description: "Core language for AI/ML, scripting, automation, data analysis, and backend APIs.",
+    demandScore: 96,
+  },
+  {
+    id: "java",
+    name: "Java",
+    branch: "IT",
+    category: "programming",
+    description: "Enterprise backend development, OOP fundamentals, and scalable systems.",
+    demandScore: 86,
+  },
+  {
+    id: "c",
+    name: "C",
+    branch: "IT",
+    category: "systems",
+    description: "Low-level memory management, OS kernels, and firmware programming.",
+    demandScore: 82,
+  },
+  {
+    id: "cpp",
+    name: "C++",
+    branch: "IT",
+    category: "programming",
+    description: "High-performance software, competitive programming, robotics, and systems.",
+    demandScore: 88,
+  },
+  {
+    id: "javascript",
+    name: "JavaScript",
+    branch: "IT",
+    category: "web-cloud",
+    description: "Modern ES6+ programming for interactive web interfaces and full-stack apps.",
+    demandScore: 94,
+  },
+  {
+    id: "react",
+    name: "React",
+    branch: "IT",
+    category: "web-cloud",
+    description: "Component-based UI architecture, state management, and modern frontend apps.",
+    demandScore: 92,
+  },
+  {
+    id: "sql",
+    name: "SQL",
+    branch: "IT",
+    category: "data-ai",
+    description: "Relational database querying, schema design, joins, and analytical reporting.",
+    demandScore: 93,
+  },
+  {
+    id: "machine-learning",
+    name: "Machine Learning",
+    branch: "IT",
+    category: "data-ai",
+    description: "Supervised/unsupervised learning, feature engineering, model evaluation, and deployment.",
+    demandScore: 95,
+  },
+  {
+    id: "data-science",
+    name: "Data Science",
+    branch: "IT",
+    category: "data-ai",
+    description: "Statistical modeling, exploratory analysis, visualization, and storytelling with data.",
+    demandScore: 91,
+  },
+  {
+    id: "cloud-computing",
+    name: "Cloud Computing",
+    branch: "IT",
+    category: "web-cloud",
+    description: "AWS/Azure/GCP fundamentals, containers, serverless, and distributed infrastructure.",
+    demandScore: 93,
+  },
+  {
+    id: "cybersecurity",
+    name: "Cybersecurity",
+    branch: "IT",
+    category: "systems",
+    description: "Network defense, OWASP security, threat modeling, SIEM, and incident response.",
+    demandScore: 90,
+  },
+  {
+    id: "data-structures",
+    name: "Data Structures",
+    branch: "IT",
+    category: "programming",
+    description: "Trees, graphs, dynamic programming, complexity analysis, and problem solving.",
+    demandScore: 97,
+  },
+  {
+    id: "operating-systems",
+    name: "Operating Systems",
+    branch: "IT",
+    category: "systems",
+    description: "Processes, threads, scheduling, memory management, Linux, and concurrency.",
+    demandScore: 87,
+  },
+
+  // ── ECE & Hardware Skills ──
+  {
+    id: "digital-electronics",
+    name: "Digital Electronics",
+    branch: "ECE",
+    category: "core-ece",
+    description: "Boolean algebra, combinational/sequential logic, state machines, and timing.",
+    demandScore: 88,
+  },
+  {
+    id: "analog-electronics",
+    name: "Analog Electronics",
+    branch: "ECE",
+    category: "core-ece",
+    description: "Op-amps, transistors, filters, power conditioning, and mixed-signal fundamentals.",
+    demandScore: 81,
+  },
+  {
+    id: "vlsi",
+    name: "VLSI",
+    branch: "ECE",
+    category: "hardware",
+    description: "CMOS design, physical design, static timing analysis, and semiconductor workflows.",
+    demandScore: 90,
+  },
+  {
+    id: "verilog",
+    name: "Verilog",
+    branch: "ECE",
+    category: "hardware",
+    description: "RTL hardware description, testbenches, synthesis, and FPGA/ASIC simulation.",
+    demandScore: 87,
+  },
+  {
+    id: "embedded-c",
+    name: "Embedded C",
+    branch: "ECE",
+    category: "hardware",
+    description: "Bare-metal C, registers, interrupts, DMA, and real-time firmware development.",
+    demandScore: 91,
+  },
+  {
+    id: "microcontrollers",
+    name: "Microcontrollers",
+    branch: "ECE",
+    category: "hardware",
+    description: "ARM Cortex, ESP32, STM32, AVR peripherals (SPI, I2C, UART, PWM, ADC).",
+    demandScore: 89,
+  },
+  {
+    id: "pcb-design",
+    name: "PCB Design",
+    branch: "ECE",
+    category: "hardware",
+    description: "Schematic capture, multi-layer layout, impedance control, and KiCad/Altium workflows.",
+    demandScore: 79,
+  },
+  {
+    id: "signal-processing",
+    name: "Signal Processing",
+    branch: "ECE",
+    category: "core-ece",
+    description: "FFT, DSP filters, sampling theory, audio/image processing, and spectral analysis.",
+    demandScore: 84,
+  },
+  {
+    id: "communication-systems",
+    name: "Communication Systems",
+    branch: "ECE",
+    category: "core-ece",
+    description: "Modulation, OFDM, wireless links, 4G/5G architecture, and error-correcting codes.",
+    demandScore: 85,
+  },
+  {
+    id: "iot",
+    name: "IoT",
+    branch: "ECE",
+    category: "hardware",
+    description: "Connected sensor nodes, MQTT/BLE/LoRaWAN protocols, edge telemetry, and dashboards.",
+    demandScore: 88,
+  },
+  {
+    id: "matlab",
+    name: "MATLAB",
+    branch: "ECE",
+    category: "core-ece",
+    description: "Numerical simulation, Simulink modeling, control loops, and signal visualization.",
+    demandScore: 80,
+  },
+  {
+    id: "robotics",
+    name: "Robotics",
+    branch: "ECE",
+    category: "hardware",
+    description: "Kinematics, sensor fusion, motor control, ROS fundamentals, and autonomous navigation.",
+    demandScore: 86,
+  },
+] as const;
+
+export const SKILL_BY_ID: ReadonlyMap<string, SkillDefinition> = new Map(
+  SKILLS_CATALOG.map((skill) => [skill.id, skill]),
+);
+
+export const IT_SKILLS = SKILLS_CATALOG.filter((skill) => skill.branch === "IT");
+export const ECE_SKILLS = SKILLS_CATALOG.filter((skill) => skill.branch === "ECE");
+
+export function getSkillName(skillId: string): string {
+  return SKILL_BY_ID.get(skillId)?.name ?? skillId;
+}

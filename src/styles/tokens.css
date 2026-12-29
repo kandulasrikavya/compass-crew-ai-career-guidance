@@ -1,0 +1,223 @@
+/*
+ * Centralized Design System Tokens
+ * AI Career Guidance — IT & ECE Engineering Students
+ *
+ * Tier 1: Primitive palette tokens
+ * Tier 2: Semantic light & dark surface, text, border, and brand tokens
+ * Tier 3: Elevation, radii, layout, and motion tokens
+ */
+
+:root {
+  color-scheme: light;
+
+  /* ── Tier 1: Neutral Slate Scale ── */
+  --palette-white: #ffffff;
+  --palette-slate-25: #fcfdff;
+  --palette-slate-50: #f8fafc;
+  --palette-slate-100: #f1f5f9;
+  --palette-slate-200: #e2e8f0;
+  --palette-slate-300: #cbd5e1;
+  --palette-slate-400: #94a3b8;
+  --palette-slate-500: #64748b;
+  --palette-slate-600: #475569;
+  --palette-slate-700: #334155;
+  --palette-slate-800: #1e293b;
+  --palette-slate-900: #0f172a;
+  --palette-slate-950: #020617;
+
+  /* ── Tier 1: Deep Navy ── */
+  --palette-navy-800: #162a4a;
+  --palette-navy-900: #0f1f3d;
+  --palette-navy-950: #0a1428;
+
+  /* ── Tier 1: Electric Blue ── */
+  --palette-blue-50: #eff6ff;
+  --palette-blue-100: #dbeafe;
+  --palette-blue-200: #bfdbfe;
+  --palette-blue-500: #3b82f6;
+  --palette-blue-600: #2563eb;
+  --palette-blue-700: #1d4ed8;
+  --palette-blue-800: #1e40af;
+
+  /* ── Tier 1: Cyan Highlight ── */
+  --palette-cyan-50: #ecfeff;
+  --palette-cyan-100: #cffafe;
+  --palette-cyan-200: #a5f3fc;
+  --palette-cyan-500: #06b6d4;
+  --palette-cyan-600: #0891b2;
+  --palette-cyan-700: #0e7490;
+
+  /* ── Tier 1: Restrained Violet ── */
+  --palette-violet-50: #f5f3ff;
+  --palette-violet-100: #ede9fe;
+  --palette-violet-200: #ddd6fe;
+  --palette-violet-600: #7c3aed;
+  --palette-violet-700: #6d28d9;
+
+  /* ── Tier 1: Status Colors ── */
+  --palette-emerald-50: #ecfdf5;
+  --palette-emerald-200: #a7f3d0;
+  --palette-emerald-600: #059669;
+  --palette-emerald-700: #047857;
+
+  --palette-amber-50: #fffbeb;
+  --palette-amber-200: #fde68a;
+  --palette-amber-600: #d97706;
+  --palette-amber-700: #b45309;
+
+  --palette-rose-50: #fff1f2;
+  --palette-rose-200: #fecdd3;
+  --palette-rose-600: #e11d48;
+  --palette-rose-700: #be123c;
+
+  /* ── Tier 2: Semantic Surfaces ── */
+  --surface-canvas: var(--palette-slate-50);
+  --surface-default: var(--palette-white);
+  --surface-subtle: var(--palette-slate-25);
+  --surface-muted: var(--palette-slate-100);
+  --surface-elevated: var(--palette-white);
+  --surface-navy: var(--palette-navy-900);
+
+  /* ── Tier 2: Semantic Text ── */
+  --text-primary: var(--palette-navy-950);
+  --text-secondary: var(--palette-slate-600);
+  --text-muted: var(--palette-slate-500);
+  --text-inverse: var(--palette-white);
+  --text-brand: var(--palette-blue-700);
+  --text-accent-cyan: var(--palette-cyan-700);
+  --text-accent-violet: var(--palette-violet-700);
+
+  /* ── Tier 2: Semantic Borders ── */
+  --border-subtle: var(--palette-slate-200);
+  --border-default: #d6dde8;
+  --border-strong: var(--palette-slate-400);
+  --border-control: #6b7a90;
+  --border-brand: var(--palette-blue-600);
+
+  /* ── Tier 2: Semantic Accents ── */
+  --accent-primary: var(--palette-blue-600);
+  --accent-primary-hover: var(--palette-blue-700);
+  --accent-primary-soft: var(--palette-blue-50);
+  --accent-navy: var(--palette-navy-900);
+  --accent-navy-hover: var(--palette-navy-800);
+  --accent-cyan: var(--palette-cyan-600);
+  --accent-cyan-soft: var(--palette-cyan-50);
+  --accent-violet: var(--palette-violet-600);
+  --accent-violet-soft: var(--palette-violet-50);
+
+  /* ── Tier 2: Status Semantics ── */
+  --status-success: var(--palette-emerald-700);
+  --status-success-bg: var(--palette-emerald-50);
+  --status-success-border: var(--palette-emerald-200);
+
+  --status-warning: var(--palette-amber-700);
+  --status-warning-bg: var(--palette-amber-50);
+  --status-warning-border: var(--palette-amber-200);
+
+  --status-danger: var(--palette-rose-700);
+  --status-danger-bg: var(--palette-rose-50);
+  --status-danger-border: var(--palette-rose-200);
+
+  /* ── Tier 3: Elevation & Focus ── */
+  --shadow-xs: 0 1px 2px 0 rgb(10 20 40 / 0.04);
+  --shadow-sm: 0 1px 3px 0 rgb(10 20 40 / 0.06), 0 1px 2px -1px rgb(10 20 40 / 0.04);
+  --shadow-md: 0 4px 12px -2px rgb(10 20 40 / 0.06), 0 2px 4px -2px rgb(10 20 40 / 0.04);
+  --shadow-lg: 0 12px 28px -6px rgb(10 20 40 / 0.08), 0 4px 8px -4px rgb(10 20 40 / 0.04);
+  --focus-ring-color: var(--palette-blue-600);
+
+  /* ── Tier 3: Radii ── */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.25rem;
+  --radius-pill: 9999px;
+
+  /* ── Tier 3: Layout & Motion ── */
+  --container-max: 75rem;
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 150ms;
+  --duration-base: 220ms;
+
+  /* ── Tier 3: Skeleton ── */
+  --skeleton-tone: color-mix(in oklab, var(--text-primary) 9%, var(--surface-default));
+  --skeleton-highlight: color-mix(in oklab, var(--text-primary) 3%, var(--surface-default));
+
+  /* ── Tier 3: Chart Palette ── */
+  --chart-grid: #e2e8f0;
+  --chart-tick: #64748b;
+  --chart-blue: #2563eb;
+  --chart-cyan: #0891b2;
+  --chart-violet: #7c3aed;
+  --chart-navy: #0f1f3d;
+  --chart-emerald: #059669;
+  --chart-amber: #d97706;
+}
+
+/* ── Dark Mode Tokens (triggered cleanly by user toggle via [data-theme="dark"]) ── */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --surface-canvas: #09111f;
+  --surface-default: #0f1a2e;
+  --surface-subtle: #13213a;
+  --surface-muted: #192944;
+  --surface-elevated: #14223b;
+  --surface-navy: #070d18;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #b7c5da;
+  --text-muted: #8ea1bc;
+  --text-inverse: #ffffff;
+  --text-brand: #60a5fa;
+  --text-accent-cyan: #22d3ee;
+  --text-accent-violet: #a78bfa;
+
+  --border-subtle: #1f314f;
+  --border-default: #294064;
+  --border-strong: #3d5a86;
+  --border-control: #5272a1;
+  --border-brand: #3b82f6;
+
+  --accent-primary: #3b82f6;
+  --accent-primary-hover: #2563eb;
+  --accent-primary-soft: rgb(59 130 246 / 0.16);
+  --accent-navy: #1d4ed8;
+  --accent-navy-hover: #2563eb;
+  --accent-cyan: #06b6d4;
+  --accent-cyan-soft: rgb(6 182 212 / 0.15);
+  --accent-violet: #8b5cf6;
+  --accent-violet-soft: rgb(139 92 246 / 0.16);
+
+  --status-success: #34d399;
+  --status-success-bg: rgb(16 185 129 / 0.14);
+  --status-success-border: rgb(52 211 153 / 0.35);
+
+  --status-warning: #fbbf24;
+  --status-warning-bg: rgb(245 158 11 / 0.14);
+  --status-warning-border: rgb(251 191 36 / 0.35);
+
+  --status-danger: #fb7185;
+  --status-danger-bg: rgb(244 63 94 / 0.14);
+  --status-danger-border: rgb(251 113 133 / 0.35);
+
+  --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.25);
+  --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.32), 0 1px 2px -1px rgb(0 0 0 / 0.2);
+  --shadow-md: 0 6px 16px -4px rgb(0 0 0 / 0.38);
+  --shadow-lg: 0 16px 36px -8px rgb(0 0 0 / 0.45);
+  --focus-ring-color: #60a5fa;
+
+  --chart-grid: #1f314f;
+  --chart-tick: #94a3b8;
+}
+
+@media (forced-colors: active) {
+  :root {
+    --border-subtle: CanvasText;
+    --border-default: CanvasText;
+    --border-control: CanvasText;
+    --focus-ring-color: Highlight;
+    --skeleton-tone: GrayText;
+    --skeleton-highlight: GrayText;
+  }
+}
